@@ -12,6 +12,8 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-11-21
+
 ### Modifié
 - **Publication sur tag seulement** : Cloudflare Pages publiait le CDN à chaque push sur `main`. La
   publication automatique est coupée côté Cloudflare, et `.github/workflows/deploy.yml` (transcrit de
