@@ -12,6 +12,8 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-11-21
+
 ### Ajouté
 - **`fonts/magic-osc-fonts.css`** : feuille du site vitrine de Magic OSC, Antonio (titres), Archivo (texte
   courant) et IBM Plex Mono (messages OSC), quatre fichiers déjà présents dans le dépôt. Aucune des trois n'a
