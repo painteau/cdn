@@ -12,6 +12,18 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 ## [Unreleased]
 
+### Modifié
+- **Publication sur tag seulement** : Cloudflare Pages publiait le CDN à chaque push sur `main`. La
+  publication automatique est coupée côté Cloudflare, et `.github/workflows/deploy.yml` (transcrit de
+  `oyant-web`) la déclenche sur un tag `vX.Y.Z` ou à la main, refuse un tag qui n'est pas la pointe de
+  `main`, attend la fin du déploiement et compare le `CHANGELOG.md` servi à celui du commit publié.
+- La synchro GitLab ne part plus que sur un push de `main` : lancée aussi par chaque tag, elle échouait
+  (« src refspec main does not match any »).
+
+### Retiré
+- `static.yml` et la copie GitHub Pages (`painteau.github.io/cdn`) : elle ne servait aucun domaine, et
+  son déploiement échouait au tag v0.5.0.
+
 ## [0.5.0] - 2026-11-21
 
 ### Ajouté

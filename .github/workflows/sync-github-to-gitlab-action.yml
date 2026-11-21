@@ -2,7 +2,10 @@ on:
   # Toujours declenchable a la main, filet de securite : permet de rejouer ce
   # workflow sans dependre de son declencheur automatique.
   workflow_dispatch:
+  # Branche main seulement : un push de tag lancait aussi ce miroir, qui pousse la branche main, et il
+  # echouait a chaque tag (v0.4.0, v0.5.0).
   push:
+    branches: [main]
 
 jobs:
   sync-to-gitlab:
