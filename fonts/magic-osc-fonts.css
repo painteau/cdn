@@ -1,0 +1,44 @@
+/* Polices auto-hébergées pour le site vitrine de Magic OSC (magicosc.breizhzion.com).
+
+   Antonio (titres, étiquettes de gaffer), Archivo (texte courant), IBM Plex Mono (messages OSC).
+   Fichiers déjà présents dans ce dépôt : cette feuille ne fait que les regrouper, pour que le site
+   ne charge qu'une feuille.
+
+   URLS RELATIVES A LA RACINE : une URL relative dans une feuille CSS se résout par rapport à la
+   FEUILLE, donc `/fonts/...` reste sur le domaine qui a servi ce fichier (voir encodarr-fonts.css).
+
+   Aucune des trois n'a l'espace fine insécable (U+202F) ni le coréen : le site met des espaces
+   insécables ordinaires (U+00A0) dans la ponctuation française, et les pages coréennes retombent
+   sur la police du système pour le hangeul. */
+
+@font-face {
+  font-family: "Antonio";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/Antonio/Antonio-Bold/Antonio-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/Archivo/Archivo-Regular/Archivo-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/Archivo/Archivo-SemiBold/Archivo-SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/ibm-plex-mono/IBMPlexMono-Medium.woff2") format("woff2");
+}

@@ -12,6 +12,11 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 ## [Unreleased]
 
+### Ajouté
+- **`fonts/magic-osc-fonts.css`** : feuille du site vitrine de Magic OSC, Antonio (titres), Archivo (texte
+  courant) et IBM Plex Mono (messages OSC), quatre fichiers déjà présents dans le dépôt. Aucune des trois n'a
+  l'espace fine insécable ni le hangeul, ce que la feuille rappelle en tête.
+
 ### Modifié
 - `.gitignore` : toute variante `.env.*` est ignorée, sauf `.env.example`. Une copie de sauvegarde `.env.bak-*` porte les mêmes secrets que `.env` (règle de parc du 2026-11-03).
 
