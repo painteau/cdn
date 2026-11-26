@@ -12,6 +12,12 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-11-26
+
+### Ajouté
+- **`img/badges/`** : badges officiels des magasins en français, non modifiés (`app-store-fr-noir.svg`,
+  `app-store-fr-blanc.svg`, `google-play-fr.png`), avec leurs sources et leurs règles d'usage dans `LISEZMOI.md`.
+
 ## [0.7.0] - 2026-11-26
 
 ### Ajouté
