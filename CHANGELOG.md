@@ -12,6 +12,15 @@ L'historique git reste la source de vérité pour ce qui précède.
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-11-26
+
+### Ajouté
+- **`fonts/appermittent-fonts.css`** pour la vitrine `appermittent.fr` : Cormorant Garamond 300, 400 et 600,
+  Sora 400, 500 et 600, URL relatives.
+- **Cormorant Garamond Light (300) et Regular (400)** dans `fonts/cormorant-garamond/`, même jeu de 229
+  caractères et mêmes fonctions typographiques que le SemiBold déjà servi, signature `wOF2` vérifiée.
+- Domaine `cdn.appermittent.fr`.
+
 ## [0.6.0] - 2026-11-21
 
 ### Modifié
